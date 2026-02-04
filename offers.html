@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- =====================================================
+         Old Greenbrier Restaurant - Offers & Promotions Page
+         Current Deals and Special Offers
+         ===================================================== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- SEO Meta Tags -->
+    <title>Special Offers & Promotions | Old Greenbrier Restaurant</title>
+    <meta name="description" content="Check out current promotions and special offers at Old Greenbrier Restaurant. Family deals, catering discounts, and seasonal specials on authentic Southern BBQ.">
+    <meta name="keywords" content="BBQ deals, restaurant specials, promotions, discounts, Madison Alabama, catering offers, family meals">
+    <meta name="author" content="Old Greenbrier Restaurant">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Special Offers | Old Greenbrier Restaurant">
+    <meta property="og:description" content="Current promotions and deals at Old Greenbrier Restaurant in Madison, AL.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.oldgreenbrier.com/offers">
+    <meta property="og:image" content="images/op%20bbq.jpeg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/Greenbriar-Logo-Chicken71.png">
+    <link rel="apple-touch-icon" href="images/Greenbriar-Logo-Chicken71.png">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- =====================================================
+         Header Section with Navigation
+         ===================================================== -->
+    <header class="main-header">
+        <div class="container">
+            <!-- Logo Section -->
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/Greenbriar-Logo-Chicken71.png" alt="Old Greenbrier Restaurant Logo" class="logo-img">
+                    <div class="logo-text">
+                        <h1>Old Greenbrier</h1>
+                        <span class="tagline">Restaurant</span>
+                    </div>
+                </a>
+            </div>
+            
+            <!-- Main Navigation -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="celebrations.html">Celebrations</a></li>
+                    <li><a href="offers.html" class="active">Offers</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Dark Mode Toggle Button -->
+            <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle Dark Mode">
+                <span class="sun-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"/>
+                        <line x1="12" y1="1" x2="12" y2="3"/>
+                        <line x1="12" y1="21" x2="12" y2="23"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                        <line x1="1" y1="12" x2="3" y2="12"/>
+                        <line x1="21" y1="12" x2="23" y2="12"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                    </svg>
+                </span>
+                <span class="moon-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                </span>
+            </button>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Mobile Menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- =====================================================
+         Page Hero Section
+         ===================================================== -->
+    <section class="page-hero offers-hero">
+        <div class="container">
+            <h1>Current Promotions & Offers</h1>
+            <p>Great deals on great food - check out our latest specials!</p>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         Main Content Section
+         ===================================================== -->
+    <main class="main-content">
+        <!-- Offers Introduction -->
+        <section class="section offers-intro">
+            <div class="container">
+                <div class="intro-content float-in">
+                    <h2>Save on Southern BBQ</h2>
+                    <p>At Old Greenbrier Restaurant, we believe great food should be accessible to everyone. Check out our current promotions and special offers below!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Current Offers Grid -->
+        <section class="section offers-current">
+            <div class="container">
+                <h2 class="section-title float-in">Current Offers</h2>
+                
+                <div class="offers-grid">
+                    <!-- Offer Card 1 - Family Pack -->
+                    <div class="offer-card featured float-in float-in-delay-1">
+                        <div class="offer-badge">POPULAR</div>
+                        <div class="offer-image">
+                            <!-- IMAGE: Family meal/BBQ platter -->
+                            <img src="images/family bbq.png" alt="Family BBQ Pack Special" loading="lazy">
+                        </div>
+                        <div class="offer-content">
+                            <h3>Family BBQ Pack</h3>
+                            <p class="offer-description">Feed the whole family! Get 2 lbs of pulled pork, 1 lb of chicken, 4 sides, and bread for one great price.</p>
+                            <div class="offer-price">
+                                <span class="price">$49.99</span>
+                                <span class="savings">Feeds 4-6 people</span>
+                            </div>
+                            <div class="offer-valid">
+                                <span>Valid: Every Day</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">Order Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Offer Card 2 - Lunch Special -->
+                    <div class="offer-card">
+                        <div class="offer-badge sale">WEEKDAY</div>
+                        <div class="offer-image">
+                            <!-- IMAGE: BBQ plate/lunch -->
+                            <img src="images/dining1.jpg" alt="Lunch Special" loading="lazy">
+                        </div>
+                        <div class="offer-content">
+                            <h3>Lunch Special</h3>
+                            <p class="offer-description">Enjoy any sandwich plate with a drink for a special lunch price. Available Monday through Friday.</p>
+                            <div class="offer-price">
+                                <span class="price">$9.99</span>
+                                <span class="savings">Save up to $3!</span>
+                            </div>
+                            <div class="offer-valid">
+                                <span>Mon-Fri, 10am-2pm</span>
+                            </div>
+                            <a href="services.html" class="btn btn-secondary">View Menu</a>
+                        </div>
+                    </div>
+
+                    <!-- Offer Card 3 - Catering Discount -->
+                    <div class="offer-card">
+                        <div class="offer-badge">CATERING</div>
+                        <div class="offer-image">
+                            <!-- IMAGE: Catering setup -->
+                            <img src="images/dining2.jpg" alt="Catering Special Offer" loading="lazy">
+                        </div>
+                        <div class="offer-content">
+                            <h3>Large Group Catering</h3>
+                            <p class="offer-description">Book catering for 50+ guests and receive 10% off your total order. Perfect for corporate events!</p>
+                            <div class="offer-price">
+                                <span class="price">10% OFF</span>
+                                <span class="savings">Orders 50+ guests</span>
+                            </div>
+                            <div class="offer-valid">
+                                <span>Call for details</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-secondary">Get Quote</a>
+                        </div>
+                    </div>
+
+                    <!-- Offer Card 4 - Senior Discount -->
+                    <div class="offer-card">
+                        <div class="offer-badge">EVERYDAY</div>
+                        <div class="offer-image">
+                            <!-- IMAGE: Restaurant interior/dining -->
+                            <img src="images/senior.png" alt="Senior Discount" loading="lazy">
+                        </div>
+                        <div class="offer-content">
+                            <h3>Senior Discount</h3>
+                            <p class="offer-description">Guests 60+ years young enjoy 10% off their entire meal, every day of the week.</p>
+                            <div class="offer-price">
+                                <span class="price">10% OFF</span>
+                                <span class="savings">Age 60+</span>
+                            </div>
+                            <div class="offer-valid">
+                                <span>Valid daily with ID</span>
+                            </div>
+                            <a href="services.html" class="btn btn-secondary">View Menu</a>
+                        </div>
+                    </div>
+
+                    <!-- Offer Card 5 - Kids Eat Free -->
+                    <div class="offer-card">
+                        <div class="offer-badge sale">TUESDAY</div>
+                        <div class="offer-image">
+                            <!-- IMAGE: Family dining -->
+                            <img src="images/kids.png" alt="Kids Eat Free Tuesday" loading="lazy">
+                        </div>
+                        <div class="offer-content">
+                            <h3>Kids Eat Free Tuesday</h3>
+                            <p class="offer-description">Kids 10 and under eat free from the children's menu with the purchase of an adult entrée.</p>
+                            <div class="offer-price">
+                                <span class="price">FREE</span>
+                                <span class="savings">Kids 10 & under</span>
+                            </div>
+                            <div class="offer-valid">
+                                <span>Tuesdays only</span>
+                            </div>
+                            <a href="services.html" class="btn btn-secondary">View Menu</a>
+                        </div>
+                    </div>
+
+                    <!-- Offer Card 6 - Military Discount -->
+                    <div class="offer-card">
+                        <div class="offer-badge">EVERYDAY</div>
+                        <div class="offer-image">
+                            <!-- IMAGE: Patriotic/restaurant image -->
+                            <img src="images/military.jfif" alt="Military Discount" loading="lazy">
+                        </div>
+                        <div class="offer-content">
+                            <h3>Military Appreciation</h3>
+                            <p class="offer-description">Active duty and veterans receive 15% off their meal. Thank you for your service!</p>
+                            <div class="offer-price">
+                                <span class="price">15% OFF</span>
+                                <span class="savings">Military ID required</span>
+                            </div>
+                            <div class="offer-valid">
+                                <span>Valid daily</span>
+                            </div>
+                            <a href="services.html" class="btn btn-secondary">View Menu</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seasonal Specials -->
+        <section class="section offers-seasonal">
+            <div class="container">
+                <h2 class="section-title float-in">Seasonal Specials</h2>
+                
+                <div class="seasonal-banner float-in float-in-delay-1">
+                    <div class="seasonal-content">
+                        <span class="seasonal-label">🍂 Limited Time</span>
+                        <h3>Holiday Catering Now Available!</h3>
+                        <p>Planning a holiday party or family gathering? Let Old Greenbrier handle the food! Order our famous BBQ, sides, and desserts for your next celebration. Early booking recommended.</p>
+                        <div class="seasonal-features">
+                            <span>✓ Full catering service</span>
+                            <span>✓ Pickup available</span>
+                            <span>✓ Custom menu options</span>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary">Book Holiday Catering</a>
+                    </div>
+                    <div class="seasonal-image">
+                        <!-- IMAGE: Holiday/catering themed -->
+                        <img src="images/IMG_3697.JPG" alt="Holiday Catering at Old Greenbrier" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Important Notice -->
+        <section class="section offers-notice">
+            <div class="container">
+                <div class="notice-box">
+                    <h3>📢 Important Information</h3>
+                    <ul>
+                        <li>Offers cannot be combined with other discounts unless specified.</li>
+                        <li>Prices and availability subject to change without notice.</li>
+                        <li>Please mention offer when ordering.</li>
+                        <li>Dine-in only unless otherwise noted.</li>
+                        <li>Our restaurant will be closed on Christmas Eve, Christmas Day, and New Year's Day.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Signup -->
+        <section class="section offers-newsletter">
+            <div class="container">
+                <div class="newsletter-content float-in">
+                    <h2>Don't Miss Our Deals!</h2>
+                    <p>Want to be the first to know about new promotions and special offers? Contact us to join our mailing list!</p>
+                    <div class="newsletter-contact">
+                        <a href="tel:256-351-1800" class="btn btn-primary">📞 Call (256) 351-1800</a>
+                        <a href="contact.html" class="btn btn-secondary">✉️ Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =====================================================
+         Footer Section
+         ===================================================== -->
+    <footer class="main-footer">
+        <!-- Wave Divider -->
+        <div class="footer-wave">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,64 C288,120 720,0 1440,64 L1440,120 L0,120 Z" fill="currentColor"></path>
+            </svg>
+        </div>
+        
+        <div class="footer-content">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Column 1: Brand & About -->
+                    <div class="footer-section footer-brand">
+                        <img src="images/Greenbriar-Logo-Chicken71.png" alt="Old Greenbrier Logo" class="footer-logo">
+                        <h3>Old Greenbrier Restaurant</h3>
+                        <p>Serving the best BBQ in North Alabama since generations. A true Southern tradition of slow-smoked perfection.</p>
+                        <div class="footer-social">
+                            <a href="https://www.facebook.com" target="_blank" aria-label="Facebook"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                            <a href="https://www.instagram.com" target="_blank" aria-label="Instagram"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"></rect><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle><circle cx="17.5" cy="6.5" r="1.5"></circle></svg></a>
+                            <a href="https://www.twitter.com" target="_blank" aria-label="Twitter/X"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg></a>
+                            <a href="https://www.youtube.com" target="_blank" aria-label="YouTube"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#333"></polygon></svg></a>
+                        </div>
+                    </div>
+                    
+                    <!-- Column 2: Quick Links -->
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="services.html">Menu</a></li>
+                            <li><a href="events.html">Events</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Column 3: Services -->
+                    <div class="footer-section">
+                        <h4>Our Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="services.html">Dine-In</a></li>
+                            <li><a href="celebrations.html">Celebrations</a></li>
+                            <li><a href="offers.html">Special Offers</a></li>
+                            <li><a href="contact.html">Catering</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Column 4: Contact -->
+                    <div class="footer-section footer-contact">
+                        <h4>Get In Touch</h4>
+                        <div class="contact-item">
+                            <span class="contact-icon"></span>
+                            <p>27000 County Road 20<br>Madison, AL 35756</p>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"></span>
+                            <p><a href="tel:2563511800">256-351-1800</a></p>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"></span>
+                            <p>Mon-Sat: 10AM - 8PM<br>Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 Old Greenbrier Restaurant. All rights reserved.</p>
+                    <p class="footer-tagline">Made in Madison, Alabama</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- =====================================================
+         Old Greenbrier Restaurant - Homepage
+         A Southern BBQ Tradition Since Generations
+         ===================================================== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- SEO Meta Tags -->
+    <title>Old Greenbrier Restaurant | Best BBQ in North Alabama</title>
+    <meta name="description" content="Experience the best barbecue in North Alabama at Old Greenbrier Restaurant. Authentic southern style BBQ, catfish, and more. Open 7 days a week in Madison, AL.">
+    <meta name="keywords" content="BBQ, barbecue, restaurant, Madison Alabama, southern food, catfish, ribs, catering, meeting rooms">
+    <meta name="author" content="Old Greenbrier Restaurant">
+    
+    <!-- Open Graph Meta Tags for Social Media -->
+    <meta property="og:title" content="Old Greenbrier Restaurant | Best BBQ in North Alabama">
+    <meta property="og:description" content="Authentic Southern BBQ in Madison, Alabama. Tender pork, ribs, chicken, and fresh catfish.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.oldgreenbrier.com">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/Greenbriar-Logo-Chicken71.png">
+    <link rel="apple-touch-icon" href="images/Greenbriar-Logo-Chicken71.png">
+    
+    <!-- External CSS - Single stylesheet for all pages -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- =====================================================
+         Header Section with Navigation
+         ===================================================== -->
+    <header class="main-header">
+        <div class="container">
+            <!-- Logo Section -->
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/Greenbriar-Logo-Chicken71.png" alt="Old Greenbrier Restaurant Logo" class="logo-img">
+                    <div class="logo-text">
+                        <h1>Old Greenbrier</h1>
+                        <span class="tagline">Restaurant</span>
+                    </div>
+                </a>
+            </div>
+            
+            <!-- Main Navigation -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="celebrations.html">Celebrations</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Dark Mode Toggle Button -->
+            <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle Dark Mode">
+                <span class="sun-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"/>
+                        <line x1="12" y1="1" x2="12" y2="3"/>
+                        <line x1="12" y1="21" x2="12" y2="23"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                        <line x1="1" y1="12" x2="3" y2="12"/>
+                        <line x1="21" y1="12" x2="23" y2="12"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                    </svg>
+                </span>
+                <span class="moon-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                </span>
+            </button>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Mobile Menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- =====================================================
+         Hero Section with Image Slider
+         ===================================================== -->
+    <section class="hero-section">
+        <div class="slider-container" id="heroSlider">
+            <!-- Slide 1 -->
+            <div class="slide active">
+                <div class="slide-content">
+                    <h2>Welcome to Old Greenbrier</h2>
+                    <p>The Best Barbecue in North Alabama</p>
+                    <a href="services.html" class="btn btn-primary">View Our Menu</a>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="slide">
+                <div class="slide-content">
+                    <h2>Authentic Southern BBQ</h2>
+                    <p>Tender Pork, Ribs, Chicken & Fresh Catfish</p>
+                    <a href="about.html" class="btn btn-primary">Our Story</a>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="slide">
+                <div class="slide-content">
+                    <h2>Catering Services Available</h2>
+                    <p>Let Us Cater Your Next Event</p>
+                    <a href="contact.html" class="btn btn-primary">Contact Us</a>
+                </div>
+            </div>
+            <!-- Slide 4 -->
+            <div class="slide">
+                <div class="slide-content">
+                    <h2>Upcoming Events</h2>
+                    <p>Join Us for Tider Insider, Live Music & More</p>
+                    <a href="events.html" class="btn btn-primary">View Events</a>
+                </div>
+            </div>
+            
+            <!-- Slider Navigation -->
+            <div class="slider-nav">
+                <button class="slider-btn prev" id="prevSlide" aria-label="Previous Slide">❮</button>
+                <button class="slider-btn next" id="nextSlide" aria-label="Next Slide">❯</button>
+            </div>
+            
+            <!-- Slider Dots -->
+            <div class="slider-dots" id="sliderDots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+                <span class="dot" data-slide="3"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         Main Content Area
+         ===================================================== -->
+    <main class="main-content">
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+            <div class="container">
+                <div class="section-header float-in">
+                    <h2>It's a Southern Tradition!</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="welcome-content">
+                    <div class="welcome-text float-in-left float-in-delay-1">
+                        <p>No matter how you spell it - barbeque, barbecue, bbq, or bar-b-que, a visit to the Tennessee Valley area just isn't complete until you've sat down for some authentic southern style cooking you get at Greenbrier Restaurant.</p>
+                        <p>Whether you are a casual diner or a barbecue expert, you are sure to delight in our selection of tender and juicy pork, ribs, or chicken.</p>
+                        <p>We want your visit to be a memorable experience. That's why our goal is to offer you the best tasting Bar-B-Que you've ever had, served with service by our friendly people at prices and portions that can't be beat.</p>
+                        <a href="about.html" class="btn btn-secondary">Learn More About Us</a>
+                    </div>
+                    <div class="welcome-image float-in-right float-in-delay-2">
+                        <!-- IMAGE: BBQ platter or restaurant food shot -->
+                        <!-- Using: images/op bbq.jpeg - BBQ food photo -->
+                        <img src="images/op%20bbq.jpeg" alt="Delicious BBQ at Old Greenbrier Restaurant" class="img-responsive" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features-section">
+            <div class="container">
+                <div class="section-header float-in">
+                    <h2>Why Choose Us</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="features-grid">
+                    <!-- Feature 1 -->
+                    <div class="feature-card float-in float-in-delay-1">
+                        <div class="feature-image">
+                            <img src="images/op%20bbq.jpeg" alt="Slow-Smoked BBQ" loading="lazy">
+                        </div>
+                        <h3>Slow-Smoked BBQ</h3>
+                        <p>Our meats are slow-smoked to perfection using traditional methods passed down through generations.</p>
+                    </div>
+                    <!-- Feature 2 -->
+                    <div class="feature-card float-in float-in-delay-2">
+                        <div class="feature-image">
+                            <img src="images/fish.JPG" alt="Fresh Catfish" loading="lazy">
+                        </div>
+                        <h3>Fresh Catfish</h3>
+                        <p>Pond raised, grain fed, US catfish - whole or fillet, served with our signature hushpuppies.</p>
+                    </div>
+                    <!-- Feature 3 -->
+                    <div class="feature-card float-in float-in-delay-3">
+                        <div class="feature-image">
+                            <img src="images/dining1.jpg" alt="Family Friendly Restaurant" loading="lazy">
+                        </div>
+                        <h3>Family Friendly</h3>
+                        <p>A welcoming atmosphere perfect for families, friends, and anyone who loves great food.</p>
+                    </div>
+                    <!-- Feature 4 -->
+                    <div class="feature-card float-in float-in-delay-4">
+                        <div class="feature-image">
+                            <img src="images/image-asset.jpeg" alt="Event Catering" loading="lazy">
+                        </div>
+                        <h3>Event Catering</h3>
+                        <p>Let us bring the BBQ to you! Full catering services available for events of all sizes.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Info Section -->
+        <section class="quick-info-section">
+            <div class="container">
+                <div class="section-header float-in">
+                    <h2>Visit Us Today</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="features-grid info-cards-grid">
+                    <!-- Hours Card -->
+                    <div class="feature-card info-feature-card float-in float-in-delay-1">
+                        <div class="feature-image info-icon-image">
+                            <img src="images/Working%20Hours.png" alt="Hours of Operation" loading="lazy">
+                        </div>
+                        <h3>Hours of Operation</h3>
+                        <p><strong>Monday - Saturday:</strong><br>10:00 AM - 8:00 PM</p>
+                        <p><strong>Sunday:</strong> Closed</p>
+                        <a href="contact.html" class="btn btn-secondary btn-sm">Contact Us</a>
+                    </div>
+                    <!-- Location Card -->
+                    <div class="feature-card info-feature-card">
+                        <div class="feature-image info-icon-image">
+                            <img src="images/Location.png" alt="Our Location" loading="lazy">
+                        </div>
+                        <h3>Our Location</h3>
+                        <p>27000 County Road 20<br>Madison, AL 35756<br>United States</p>
+                        <a href="https://maps.google.com/?q=27000+County+Road+20+Madison+AL+35756" target="_blank" class="btn btn-secondary btn-sm">Get Directions</a>
+                    </div>
+                    <!-- Contact Card -->
+                    <div class="feature-card info-feature-card">
+                        <div class="feature-image info-icon-image">
+                            <img src="images/contact%20us.png" alt="Contact Us" loading="lazy">
+                        </div>
+                        <h3>Contact Us</h3>
+                        <p class="phone-number-large">256-351-1800</p>
+                        <p>Call for reservations or catering inquiries</p>
+                        <a href="tel:256-351-1800" class="btn btn-primary btn-sm">Call Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Order Calculator Section -->
+        <section class="calculator-section">
+            <div class="container">
+                <div class="section-header float-in">
+                    <h2>Catering Price Estimator</h2>
+                    <div class="divider"></div>
+                    <p>Plan your next event with our easy-to-use price estimator</p>
+                </div>
+                <div class="calculator-layout">
+                    <!-- Left Side - Benefits -->
+                    <div class="calculator-info float-in-left float-in-delay-1">
+                        <div class="estimator-intro">
+                            <img src="images/Greenbriar-Logo-Chicken71.png" alt="Old Greenbrier Logo" class="intro-logo">
+                            <h3>Why Use Our Estimator?</h3>
+                        </div>
+                        <div class="estimator-content">
+                            <p class="lead-text">Planning an event should be exciting, not stressful — and that's exactly why our Catering Price Estimator is here to help.</p>
+                            
+                            <p>This tool gives you a <strong>quick and clear idea</strong> of your expected catering cost based on your guest count and food choices, so you can plan your event confidently and stay within budget.</p>
+                            
+                            <p>Instead of guessing or waiting for back-and-forth calls, you get <strong>instant guidance</strong> that helps you make smarter decisions about portions, menu options, and overall expenses.</p>
+                            
+                            <div class="benefits-highlights">
+                                <div class="highlight-item">
+                                    <span>⏱️</span>
+                                    <span>Saves Time</span>
+                                </div>
+                                <div class="highlight-item">
+                                    <span>💡</span>
+                                    <span>Improves Transparency</span>
+                                </div>
+                                <div class="highlight-item">
+                                    <span>✨</span>
+                                    <span>Smoother Booking</span>
+                                </div>
+                            </div>
+                            
+                            <p class="closing-quote">"Great food brings people together, and good planning makes it even better."</p>
+                            
+                            <div class="cta-contact">
+                                <p>Ready to finalize your order?</p>
+                                <a href="tel:256-351-1800" class="btn btn-secondary">📞 Call 256-351-1800</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Right Side - Calculator -->
+                    <div class="calculator-container">
+                        <div class="calculator" id="cateringCalculator">
+                            <div class="calculator-header">
+                                <span class="calc-icon">🧮</span>
+                                <p>Fill in your event details below</p>
+                            </div>
+                            <div class="calc-row">
+                                <label for="guestCount">Number of Guests:</label>
+                                <input type="number" id="guestCount" min="1" max="500" value="25" placeholder="Enter number of guests">
+                            </div>
+                            <div class="calc-row">
+                                <label for="mealType">Meal Type:</label>
+                                <select id="mealType">
+                                    <option value="15">BBQ Plate ($15/person)</option>
+                                    <option value="18">Deluxe BBQ Plate ($18/person)</option>
+                                    <option value="21">Combination Dinner ($21/person)</option>
+                                    <option value="25">Premium Feast ($25/person)</option>
+                                </select>
+                            </div>
+                            <div class="calc-row">
+                                <label for="sidesCount">Extra Sides:</label>
+                                <select id="sidesCount">
+                                    <option value="0">No Extra Sides</option>
+                                    <option value="3">1 Extra Side ($3/person)</option>
+                                    <option value="5">2 Extra Sides ($5/person)</option>
+                                </select>
+                            </div>
+                            <div class="calc-row">
+                                <label for="dessert">Include Dessert:</label>
+                                <select id="dessert">
+                                    <option value="0">No Dessert</option>
+                                    <option value="4">Yes ($4/person)</option>
+                                </select>
+                            </div>
+                            <button type="button" class="btn btn-primary btn-full" id="calculateBtn">Calculate Estimate</button>
+                            <div class="calc-result" id="calcResult">
+                                <span class="result-label">Estimated Total</span>
+                                <p class="result-amount"><strong>$0.00</strong></p>
+                                <span class="result-note">Per person: $0.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content float-in">
+                    <h2>Ready to Experience Real Southern BBQ?</h2>
+                    <p>Come visit us today or give us a call for catering your next event!</p>
+                    <div class="cta-buttons">
+                        <a href="services.html" class="btn btn-primary">View Menu</a>
+                        <a href="contact.html" class="btn btn-outline">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =====================================================
+         Footer Section
+         ===================================================== -->
+    <footer class="main-footer">
+        <!-- Wave Divider -->
+        <div class="footer-wave">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,64 C288,120 720,0 1440,64 L1440,120 L0,120 Z" fill="currentColor"></path>
+            </svg>
+        </div>
+        
+        <div class="footer-content">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Column 1: Brand & About -->
+                    <div class="footer-section footer-brand">
+                        <img src="images/Greenbriar-Logo-Chicken71.png" alt="Old Greenbrier Logo" class="footer-logo">
+                        <h3>Old Greenbrier Restaurant</h3>
+                        <p>Serving the best BBQ in North Alabama since generations. A true Southern tradition of slow-smoked perfection.</p>
+                        <div class="footer-social">
+                            <a href="https://www.facebook.com" target="_blank" aria-label="Facebook"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                            <a href="https://www.instagram.com" target="_blank" aria-label="Instagram"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"></rect><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle><circle cx="17.5" cy="6.5" r="1.5"></circle></svg></a>
+                            <a href="https://www.twitter.com" target="_blank" aria-label="Twitter/X"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg></a>
+                            <a href="https://www.youtube.com" target="_blank" aria-label="YouTube"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#333"></polygon></svg></a>
+                        </div>
+                    </div>
+                    
+                    <!-- Column 2: Quick Links -->
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="services.html">Menu</a></li>
+                            <li><a href="events.html">Events</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Column 3: Services -->
+                    <div class="footer-section">
+                        <h4>Our Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="services.html">Dine-In</a></li>
+                            <li><a href="celebrations.html">Celebrations</a></li>
+                            <li><a href="offers.html">Special Offers</a></li>
+                            <li><a href="contact.html">Catering</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Column 4: Contact -->
+                    <div class="footer-section footer-contact">
+                        <h4>Get In Touch</h4>
+                        <div class="contact-item">
+                            <span class="contact-icon"></span>
+                            <p>27000 County Road 20<br>Madison, AL 35756</p>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"></span>
+                            <p><a href="tel:2563511800">256-351-1800</a></p>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"></span>
+                            <p>Mon-Sat: 10AM - 8PM<br>Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 Old Greenbrier Restaurant. All rights reserved.</p>
+                    <p class="footer-tagline">Made in Madison, Alabama</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- External JavaScript - Single script file for all pages -->
+    <script src="script.js"></script>
+</body>
+</html>

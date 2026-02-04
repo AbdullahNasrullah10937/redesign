@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- =====================================================
+         Old Greenbrier Restaurant - Events Page
+         Upcoming Events & Special Gatherings
+         ===================================================== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- SEO Meta Tags -->
+    <title>Events | Old Greenbrier Restaurant - Madison, AL</title>
+    <meta name="description" content="Join us for exciting events at Old Greenbrier Restaurant. Tider Insider meetings, live music, community gatherings, and special occasions in Madison, Alabama.">
+    <meta name="keywords" content="events, Tider Insider, Alabama football, live music, gatherings, Madison Alabama, BBQ events">
+    <meta name="author" content="Old Greenbrier Restaurant">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Events | Old Greenbrier Restaurant">
+    <meta property="og:description" content="Upcoming events and special gatherings at Old Greenbrier Restaurant in Madison, AL.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.oldgreenbrier.com/events">
+    <meta property="og:image" content="images/music.jpeg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/Greenbriar-Logo-Chicken71.png">
+    <link rel="apple-touch-icon" href="images/Greenbriar-Logo-Chicken71.png">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- =====================================================
+         Header Section with Navigation
+         ===================================================== -->
+    <header class="main-header">
+        <div class="container">
+            <!-- Logo Section -->
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/Greenbriar-Logo-Chicken71.png" alt="Old Greenbrier Restaurant Logo" class="logo-img">
+                    <div class="logo-text">
+                        <h1>Old Greenbrier</h1>
+                        <span class="tagline">Restaurant</span>
+                    </div>
+                </a>
+            </div>
+            
+            <!-- Main Navigation -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="events.html" class="active">Events</a></li>
+                    <li><a href="celebrations.html">Celebrations</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Dark Mode Toggle Button -->
+            <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle Dark Mode">
+                <span class="sun-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"/>
+                        <line x1="12" y1="1" x2="12" y2="3"/>
+                        <line x1="12" y1="21" x2="12" y2="23"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                        <line x1="1" y1="12" x2="3" y2="12"/>
+                        <line x1="21" y1="12" x2="23" y2="12"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                    </svg>
+                </span>
+                <span class="moon-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                </span>
+            </button>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Mobile Menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- =====================================================
+         Page Hero Section
+         ===================================================== -->
+    <section class="page-hero events-hero">
+        <div class="container">
+            <h1>Upcoming Events</h1>
+            <p>Join us for special gatherings, live entertainment, and community events</p>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         Main Content Section
+         ===================================================== -->
+    <main class="main-content">
+        <!-- Events Introduction -->
+        <section class="section events-intro">
+            <div class="container">
+                <div class="intro-content float-in">
+                    <h2>Events at Old Greenbrier</h2>
+                    <p>Old Greenbrier Restaurant is more than just a place to enjoy great barbecue – we're a community gathering spot. From Alabama football fan events to live music nights, there's always something happening at the Greenbrier!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Events -->
+        <section class="section events-featured">
+            <div class="container">
+                <h2 class="section-title float-in">Featured Events</h2>
+                
+                <div class="events-grid">
+                    <!-- Event Card 1 - Tider Insider -->
+                    <article class="event-card featured float-in float-in-delay-1">
+                        <div class="event-image">
+                            <!-- IMAGE: Stadium/Alabama football themed image -->
+                            <!-- Replace with: images/stadium.jpeg - Alabama football/stadium photo -->
+                            <img src="images/stadium.jpeg" alt="Tider Insider Event - Alabama Football Fan Gathering" loading="lazy">
+                            <div class="event-date-badge">
+                                <span class="month">Monthly</span>
+                                <span class="day">Thu</span>
+                            </div>
+                        </div>
+                        <div class="event-details">
+                            <span class="event-category">Sports</span>
+                            <h3>Tider Insider</h3>
+                            <p class="event-description">Join the Bama Club at Greenbrier Restaurant! Multiple speakers will be presenting and all Alabama fans are welcome. Dinner starts at 5:00pm and presentations run from 6:30pm - 8:30pm.</p>
+                            <div class="event-meta">
+                                <span class="event-time">🕐 5:00 PM - 8:30 PM</span>
+                                <span class="event-location">📍 Main Dining Room</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-secondary">RSVP Now</a>
+                        </div>
+                    </article>
+
+                    <!-- Event Card 2 - Live Music -->
+                    <article class="event-card featured">
+                        <div class="event-image">
+                            <!-- IMAGE: Live music/entertainment photo -->
+                            <!-- Replace with: images/music.jpeg - Live music performance -->
+                            <img src="images/music.jpeg" alt="Live Music Night at Old Greenbrier" loading="lazy">
+                            <div class="event-date-badge">
+                                <span class="month">Weekly</span>
+                                <span class="day">Fri</span>
+                            </div>
+                        </div>
+                        <div class="event-details">
+                            <span class="event-category">Entertainment</span>
+                            <h3>Live Music Fridays</h3>
+                            <p class="event-description">Enjoy live local music while you dine on our famous BBQ. Great food, great music, great atmosphere!</p>
+                            <div class="event-meta">
+                                <span class="event-time">🕐 6:00 PM - 9:00 PM</span>
+                                <span class="event-location">📍 Patio Area</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-secondary">Learn More</a>
+                        </div>
+                    </article>
+
+                    <!-- Event Card 3 - Community Gathering -->
+                    <article class="event-card featured">
+                        <div class="event-image">
+                            <!-- IMAGE: Community/dining event photo -->
+                            <!-- Replace with: images/dining1.jpg - Restaurant dining scene -->
+                            <img src="images/dining1.jpg" alt="Community Gathering at Old Greenbrier Restaurant" loading="lazy">
+                            <div class="event-date-badge">
+                                <span class="month">Various</span>
+                                <span class="day">Dates</span>
+                            </div>
+                        </div>
+                        <div class="event-details">
+                            <span class="event-category">Community</span>
+                            <h3>Community Gatherings</h3>
+                            <p class="event-description">Host your church group, civic organization, or community meeting at Old Greenbrier. We have meeting rooms available for groups of all sizes.</p>
+                            <div class="event-meta">
+                                <span class="event-time">🕐 Flexible Scheduling</span>
+                                <span class="event-location">📍 Private Meeting Rooms</span>
+                            </div>
+                            <a href="services.html" class="btn btn-secondary">View Rooms</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Event Calendar Section -->
+        <section class="section events-calendar">
+            <div class="container">
+                <h2 class="section-title float-in">Event Calendar</h2>
+                
+                <div class="calendar-note">
+                    <p> <strong>Note:</strong> Events are subject to change. Please call us at <a href="tel:256-351-1800">(256) 351-1800</a> to confirm event details and make reservations.</p>
+                </div>
+
+                <div class="event-list">
+                    <!-- Upcoming Event Item -->
+                    <div class="event-list-item">
+                        <div class="event-date">
+                            <span class="day">First</span>
+                            <span class="month">Thursday</span>
+                        </div>
+                        <div class="event-info">
+                            <h4>Tider Insider Monthly Meeting</h4>
+                            <p>Monthly Alabama football fan gathering with guest speakers and dinner service.</p>
+                            <span class="event-time">5:00 PM - 8:30 PM</span>
+                        </div>
+                        <div class="event-action">
+                            <span class="event-status recurring">Recurring</span>
+                        </div>
+                    </div>
+
+                    <!-- Event Item 2 -->
+                    <div class="event-list-item">
+                        <div class="event-date">
+                            <span class="day">Every</span>
+                            <span class="month">Friday</span>
+                        </div>
+                        <div class="event-info">
+                            <h4>Live Music Night</h4>
+                            <p>Enjoy local musicians while dining on our famous BBQ dishes.</p>
+                            <span class="event-time">6:00 PM - 9:00 PM</span>
+                        </div>
+                        <div class="event-action">
+                            <span class="event-status recurring">Recurring</span>
+                        </div>
+                    </div>
+
+                    <!-- Event Item 3 -->
+                    <div class="event-list-item">
+                        <div class="event-date">
+                            <span class="day">Every</span>
+                            <span class="month">Saturday</span>
+                        </div>
+                        <div class="event-info">
+                            <h4>Family BBQ Special</h4>
+                            <p>Family-sized portions at special prices. Perfect for weekend gatherings!</p>
+                            <span class="event-time">11:00 AM - 8:00 PM</span>
+                        </div>
+                        <div class="event-action">
+                            <span class="event-status recurring">Recurring</span>
+                        </div>
+                    </div>
+
+                    <!-- Event Item - Seasonal -->
+                    <div class="event-list-item">
+                        <div class="event-date">
+                            <span class="day">Holiday</span>
+                            <span class="month">Season</span>
+                        </div>
+                        <div class="event-info">
+                            <h4>Holiday Catering Available</h4>
+                            <p>Let us cater your holiday parties and family gatherings. Order early!</p>
+                            <span class="event-time">Call for availability</span>
+                        </div>
+                        <div class="event-action">
+                            <span class="event-status seasonal">Seasonal</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Past Events Gallery -->
+        <section class="section events-gallery">
+            <div class="container">
+                <h2 class="section-title float-in">Past Event Memories</h2>
+                <p class="section-subtitle float-in float-in-delay-1">A look back at some of our favorite gatherings</p>
+                
+                <div class="gallery-grid">
+                    <!-- Gallery Item 1 -->
+                    <div class="gallery-item">
+                        <!-- IMAGE: BBQ event photo -->
+                        <img src="images/image-asset-7 (2).jpeg" alt="BBQ Event at Old Greenbrier" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Anniversery party of Mr & Mrs Smith</span>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 2 -->
+                    <div class="gallery-item">
+                        <!-- IMAGE: Restaurant dining photo -->
+                        <img src="images/marywyle.jpg" alt="Special Event Dining" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Birthday of Mary Wyle</span>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 3 -->
+                    <div class="gallery-item">
+                        <!-- IMAGE: Stadium event -->
+                        <img src="images/stadium.jpeg" alt="Alabama Football Event" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Tider Insider</span>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 4 -->
+                    <div class="gallery-item">
+                        <!-- IMAGE: Restaurant interior -->
+                        <img src="images/image-asset-2.jpeg" alt="Restaurant Event Space" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Musical Event</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Host Your Event CTA -->
+        <section class="section events-cta">
+            <div class="container">
+                <div class="cta-content float-in">
+                    <h2>Want to Host Your Event Here?</h2>
+                    <p>Old Greenbrier Restaurant offers private meeting rooms and catering services for your special occasions. Whether it's a birthday party, corporate meeting, or family reunion, we've got you covered!</p>
+                    <div class="cta-buttons">
+                        <a href="services.html" class="btn btn-primary">View Meeting Rooms</a>
+                        <a href="contact.html" class="btn btn-secondary">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =====================================================
+         Footer Section
+         ===================================================== -->
+    <footer class="main-footer">
+        <!-- Wave Divider -->
+        <div class="footer-wave">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,64 C288,120 720,0 1440,64 L1440,120 L0,120 Z" fill="currentColor"></path>
+            </svg>
+        </div>
+        
+        <div class="footer-content">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Column 1: Brand & About -->
+                    <div class="footer-section footer-brand">
+                        <img src="images/Greenbriar-Logo-Chicken71.png" alt="Old Greenbrier Logo" class="footer-logo">
+                        <h3>Old Greenbrier Restaurant</h3>
+                        <p>Serving the best BBQ in North Alabama since generations. A true Southern tradition of slow-smoked perfection.</p>
+                        <div class="footer-social">
+                            <a href="https://www.facebook.com" target="_blank" aria-label="Facebook"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                            <a href="https://www.instagram.com" target="_blank" aria-label="Instagram"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"></rect><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle><circle cx="17.5" cy="6.5" r="1.5"></circle></svg></a>
+                            <a href="https://www.twitter.com" target="_blank" aria-label="Twitter/X"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg></a>
+                            <a href="https://www.youtube.com" target="_blank" aria-label="YouTube"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#333"></polygon></svg></a>
+                        </div>
+                    </div>
+                    
+                    <!-- Column 2: Quick Links -->
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="services.html">Menu</a></li>
+                            <li><a href="events.html">Events</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Column 3: Services -->
+                    <div class="footer-section">
+                        <h4>Our Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="services.html">Dine-In</a></li>
+                            <li><a href="celebrations.html">Celebrations</a></li>
+                            <li><a href="offers.html">Special Offers</a></li>
+                            <li><a href="contact.html">Catering</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Column 4: Contact -->
+                    <div class="footer-section footer-contact">
+                        <h4>Get In Touch</h4>
+                        <div class="contact-item">
+                            <span class="contact-icon"></span>
+                            <p>27000 County Road 20<br>Madison, AL 35756</p>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"></span>
+                            <p><a href="tel:2563511800">256-351-1800</a></p>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"></span>
+                            <p>Mon-Sat: 10AM - 8PM<br>Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 Old Greenbrier Restaurant. All rights reserved.</p>
+                    <p class="footer-tagline">Made in Madison, Alabama</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
