@@ -1,9 +1,4 @@
-/**
- * =====================================================
- * Old Greenbrier Restaurant - Main JavaScript File
- * Contains all interactive functionality for the website
- * =====================================================
- */
+
 
 // Wait for DOM to be fully loaded before initializing
 document.addEventListener('DOMContentLoaded', function() {
@@ -19,12 +14,7 @@ document.addEventListener('DOMContentLoaded', function() {
     initFloatInAnimations();
 });
 
-/**
- * =====================================================
- * FUNCTION 1: Dark Mode Toggle
- * Purpose: Allows users to switch between light and dark themes
- * Persists user preference using localStorage
- * =====================================================
+/**FUNCTION 1: Dark Mode 
  */
 function initDarkMode() {
     const darkModeToggle = document.getElementById('darkModeToggle');
@@ -63,10 +53,7 @@ function initDarkMode() {
 }
 
 /**
- * =====================================================
- * Mobile Menu Toggle
- * Purpose: Handles responsive mobile navigation
- * =====================================================
+ Mobile Menu Toggle
  */
 function initMobileMenu() {
     const mobileMenuToggle = document.getElementById('mobileMenuToggle');
@@ -101,12 +88,8 @@ function initMobileMenu() {
     }
 }
 
-/**
- * =====================================================
- * FUNCTION 2: Image Slider / Gallery
- * Purpose: Creates an automatic and manual image slideshow
- * Features: Auto-play, manual navigation, dot indicators
- * =====================================================
+/*
+ FUNCTION 2: Image Slider=
  */
 function initImageSlider() {
     const sliderContainer = document.getElementById('heroSlider');
@@ -122,8 +105,7 @@ function initImageSlider() {
     let slideInterval;
     const autoPlayDelay = 5000; // 5 seconds between slides
     
-    /**
-     * Show specific slide by index
+    /*
      * @param {number} index - Index of slide to show
      */
     function showSlide(index) {
@@ -153,9 +135,7 @@ function initImageSlider() {
         });
     }
     
-    /**
-     * Go to next slide
-     */
+   
     function nextSlide() {
         showSlide(currentSlide + 1);
     }
@@ -181,9 +161,7 @@ function initImageSlider() {
         clearInterval(slideInterval);
     }
     
-    /**
-     * Reset auto-play timer (called after manual navigation)
-     */
+    
     function resetAutoPlay() {
         stopAutoPlay();
         startAutoPlay();
@@ -237,12 +215,7 @@ function initImageSlider() {
     startAutoPlay();
 }
 
-/**
- * =====================================================
- * FUNCTION 3: Catering Price Calculator
- * Purpose: Calculates estimated catering costs based on user input
- * Features: Real-time calculation, formatted currency output
- * =====================================================
+/**FUNCTION 3: Catering Price Calculator
  */
 function initCateringCalculator() {
     const calculator = document.getElementById('cateringCalculator');
@@ -372,12 +345,8 @@ function initCateringCalculator() {
     });
 }
 
-/**
- * =====================================================
- * FUNCTION 4: Contact Form Validation
- * Purpose: Validates contact form inputs before submission
- * Features: Real-time validation, error messages, success feedback
- * =====================================================
+/*
+FUNCTION 4: Contact Form Validation
  */
 function initContactFormValidation() {
     const contactForm = document.getElementById('contactForm');
@@ -403,18 +372,17 @@ function initContactFormValidation() {
     }
     
     /**
-     * Validate phone number format (optional field, but validate if provided)
      * @param {string} phone - Phone number to validate
      * @returns {boolean} True if valid or empty
      */
     function isValidPhone(phone) {
-        if (!phone || phone.trim() === '') return true; // Optional field
+        if (!phone || phone.trim() === '') return true; 
         const phoneRegex = /^[\d\s\-\(\)\+]{10,}$/;
         return phoneRegex.test(phone);
     }
     
     /**
-     * Show error message for a field
+    error message 
      * @param {HTMLElement} input - Input element
      * @param {string} message - Error message to display
      */
@@ -505,7 +473,7 @@ function initContactFormValidation() {
     }
     
     /**
-     * Validate entire form
+     
      * @returns {boolean} True if all fields are valid
      */
     function validateForm() {
@@ -524,7 +492,7 @@ function initContactFormValidation() {
     }
     
     /**
-     * Display form submission status
+    form submission status
      * @param {string} type - 'success' or 'error'
      * @param {string} message - Message to display
      */
@@ -564,7 +532,7 @@ function initContactFormValidation() {
             return;
         }
         
-        // Simulate form submission (in real implementation, this would send data to server)
+
         const submitBtn = contactForm.querySelector('.btn-submit');
         const originalText = submitBtn.textContent;
         
@@ -572,7 +540,7 @@ function initContactFormValidation() {
         submitBtn.textContent = 'Sending...';
         submitBtn.disabled = true;
         
-        // Simulate server response delay
+      
         setTimeout(function() {
             // Success message
             showFormStatus('success', 'Thank you for your message! We\'ll get back to you soon.');
@@ -593,10 +561,8 @@ function initContactFormValidation() {
 }
 
 /**
- * =====================================================
- * Services Page Tabs
- * Purpose: Handles tab navigation on services page
- * =====================================================
+  Services Page Tabs
+
  */
 function initServicesTabs() {
     const tabButtons = document.querySelectorAll('.tab-btn');
@@ -632,14 +598,11 @@ function initServicesTabs() {
     });
 }
 
-/**
- * =====================================================
- * Utility Functions
- * =====================================================
+/* Utility Functions
  */
 
 /**
- * Smooth scroll to element
+ 
  * @param {string} selector - CSS selector for target element
  */
 function smoothScrollTo(selector) {
@@ -669,7 +632,7 @@ function debounce(func, wait) {
 
 /**
  * Check if element is in viewport
- * @param {HTMLElement} element - Element to check
+ * @param {HTMLElement} element 
  * @returns {boolean} True if element is visible in viewport
  */
 function isInViewport(element) {
@@ -682,11 +645,8 @@ function isInViewport(element) {
     );
 }
 
-/**
- * =====================================================
- * FUNCTION 8: FAQ Accordion
- * Purpose: Toggle FAQ answers on click
- * =====================================================
+/* FUNCTION : FAQ Accordion
+
  */
 function initFAQAccordion() {
     const faqItems = document.querySelectorAll('.faq-item');
@@ -696,7 +656,7 @@ function initFAQAccordion() {
         
         if (question) {
             question.addEventListener('click', function() {
-                // Close other open items (optional - for single open behavior)
+
                 const isActive = item.classList.contains('active');
                 
                 // Toggle current item
@@ -710,12 +670,8 @@ function initFAQAccordion() {
     });
 }
 
-/**
- * =====================================================
- * FUNCTION 8: Scroll to Top Button
- * Purpose: Shows a button when user scrolls down
- * Allows quick navigation back to the top of the page
- * =====================================================
+/* FUNCTION 8: Scroll to Top Button
+
  */
 function initScrollToTop() {
     const scrollToTopBtn = document.getElementById('scrollToTop');
@@ -749,15 +705,11 @@ function initScrollToTop() {
     toggleScrollButton();
 }
 
-/**
- * =====================================================
- * FUNCTION 9: Float-In Animations on Scroll
- * Purpose: Animates elements when they enter the viewport
- * Creates a smooth reveal effect for headings and paragraphs
- * =====================================================
+/*FUNCTION : Float-In Animations on Scroll
+
  */
 function initFloatInAnimations() {
-    // Select all elements with float-in classes
+  
     const floatElements = document.querySelectorAll('.float-in, .float-in-left, .float-in-right, .float-in-scale');
     
     if (floatElements.length === 0) return;

@@ -1,11 +1,4 @@
-/* =====================================================
-   Old Greenbrier Restaurant - Main Stylesheet
-   Modern, responsive design with CSS Grid and Flexbox
-   ===================================================== */
 
-/* =====================================================
-   CSS Variables - Color Palette and Theme Settings
-   ===================================================== */
 :root {
     /* Primary Colors - Warm BBQ Theme */
     --color-primary: #8B2500;
@@ -86,9 +79,7 @@
     --header-height: 80px;
 }
 
-/* =====================================================
-   Float-In Animation Classes
-   ===================================================== */
+/* Float-In Animation Classes */
 .float-in {
     opacity: 0;
     transform: translateY(40px);
@@ -170,9 +161,7 @@ body.dark-mode {
     --color-off-white: #252525;
 }
 
-/* =====================================================
-   CSS Reset and Base Styles
-   ===================================================== */
+/* CSS Reset and Base Styles*/
 *,
 *::before,
 *::after {
@@ -225,9 +214,7 @@ input, textarea, select {
     font-size: inherit;
 }
 
-/* =====================================================
-   Typography Styles
-   ===================================================== */
+/* Typography Styles */
 h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-heading);
     font-weight: 600;
